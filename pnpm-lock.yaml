@@ -4519,8 +4519,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  ua-parser-js@0.7.41:
-    resolution: {integrity: sha512-O3oYyCMPYgNNHuO7Jjk3uacJWZF8loBgwrfd/5LE/HyZ3lUIOdniQ7DNXJcIgZbwioZxk0fLfI4EVnetdiX5jg==}
+  ua-parser-js@0.7.42:
+    resolution: {integrity: sha512-ul+kFKZWeI3tW5+h4OQdzAOtNh8U8da1AHgoh4BC7u0vPm8dA5RRm1+Wk6Rz0jLXme7E5xgYkJNtOQWj5+szrg==}
     hasBin: true
 
   unbox-primitive@1.1.0:
@@ -6870,7 +6870,7 @@ snapshots:
       globalthis: 1.0.4
       inherits: 2.0.4
       murmurhash-js: 1.0.0
-      ua-parser-js: 0.7.41
+      ua-parser-js: 0.7.42
 
   cliui@8.0.1:
     dependencies:
@@ -9278,7 +9278,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  ua-parser-js@0.7.41: {}
+  ua-parser-js@0.7.42: {}
 
   unbox-primitive@1.1.0:
     dependencies:
